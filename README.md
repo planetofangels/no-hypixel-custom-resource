@@ -13,6 +13,10 @@ note that this may not be allowed tho this does fake a loading and accept which 
 - items the server reskins drop back to their normal vanilla model instead of showing missing texture
 - note that this does not fall back EVERYTHING to vanilla, it was made for skyblock in general so it only gets the vanilla items and tooltips
 
+## showcase
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/5fa9c7f5-64f0-498d-b6f7-f19ae4a43000" />
+
+
 ## clickgui
 
 press `0` ingame to open it.

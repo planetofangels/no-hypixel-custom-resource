@@ -1,0 +1,16 @@
+{
+	"required": true,
+	"package": "estro.sense.client.mixin",
+	"compatibilityLevel": "JAVA_25",
+	"client": [
+		"ResourcePackBlockMixin",
+		"ItemModelRevertMixin",
+		"TooltipStyleRevertMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	},
+	"overwrites": {
+		"requireAnnotations": true
+	}
+}

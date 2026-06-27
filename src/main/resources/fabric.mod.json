@@ -1,0 +1,31 @@
+{
+	"schemaVersion": 1,
+	"id": "hypixel-no-resources",
+	"version": "${version}",
+	"name": "hypixel no resources",
+	"description": "Ignores server-forced resource packs, keeps vanilla ( or your texturepack ) and allows you to replace textures from the item names (open screen with 0)",
+	"authors": [
+		"estro"
+	],
+	"contact": {},
+	"license": "CC-BY-NC-4.0",
+	"icon": "assets/hypixel-no-resources/icon.png",
+	"environment": "client",
+	"entrypoints": {
+		"client": [
+			"estro.sense.client.HypixelNoResourcesClient"
+		]
+	},
+	"mixins": [
+		{
+			"config": "hypixel-no-resources.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*"
+	}
+}

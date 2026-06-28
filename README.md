@@ -21,7 +21,7 @@ note that this may not be allowed tho this does fake a loading and accept which 
 
 press `0` ingame to open it.
 
-type part of an items name in "item name contains", pick whatever you want from the item grid, hit add rule. now anything with that name shows up as the item you picked. example: "spirit sceptre" -> allium makes every spirit sceptre look like a allium. (like on the olds kyblock on vanilla)
+type part of an items name in "item name contains", pick whatever you want from the item grid, hit add rule. now anything with that name shows up as the item you picked. example: "spirit sceptre" -> allium makes every spirit sceptre look like a allium. (like on the old skyblock on vanilla)
 
 your rules are in the list on the left, click one to delete it. all of this is client side, nothing gets sent to the server. saved to `config/hypixel-no-resources.json`.
 

@@ -46,6 +46,5 @@ export JAVA_HOME=/path/to/jdk25
 
 jar shows up in `build/libs/`.
 
-## License
-
-Licensed under CC BY-NC 4.0. You may use, modify, and share it for non-commercial purposes, provided you give appropriate credit. See LICENSE for details.
+~~## License~~
+~~Licensed under CC BY-NC 4.0. You may use, modify, and share it for non-commercial purposes, provided you give appropriate credit. See LICENSE for details.~~

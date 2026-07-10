@@ -1,3 +1,8 @@
+# i wont update this, there are alternatives
+tho you could still use this for other stuff
+this does the same thing, just without having to set every texture manually
+https://github.com/skies-starred/Detexturify
+
 # hypixel no resources
 
 client side fabric mod for 26.2. stops servers from forcing their resource pack on you and lets you swap item textures yourself.
